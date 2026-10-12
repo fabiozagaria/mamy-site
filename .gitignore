@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+
+# Stato locale di hosting e credenziali
+.openai/
+.env
+.env.*
+!.env.example
