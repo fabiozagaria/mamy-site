@@ -1,5 +1,11 @@
 # Mamy Site · Filo di casa
 
+## English overview
+
+Filo di casa is a responsive React site for crochet and handmade crafts. Browse the gallery, filter by category, and open individual creations.
+
+[Visit Filo di casa](https://filo-di-casa.fabiozagaria.chatgpt.site/) · [Local setup](#avviare-il-progetto)
+
 Prima versione di un diario creativo dedicato a mamma, all’uncinetto e alle cose fatte a mano. Il nome **Filo di casa**, i testi e le immagini sono provvisori, da rivedere insieme a lei.
 
 **Sito pubblico:** https://filo-di-casa.fabiozagaria.chatgpt.site
