@@ -355,7 +355,7 @@ function App() {
           {profile.name}
         </a>
         <p>Un piccolo mondo fatto a mano. Con calma, con cura, con cuore.</p>
-        <span>BOZZA CREATIVA · 2026</span>
+        <span>BOZZA CREATIVA · 2027</span>
       </footer>
       <Dialog.Root open={instagramOpen} onOpenChange={setInstagramOpen}>
         <Dialog.Portal>
